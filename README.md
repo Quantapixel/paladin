@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot (367)" src="https://github.com/user-attachments/assets/e216c4dd-b7a2-4884-bff8-69fbe714ea5b" />
 <img width="1920" height="1080" alt="Screenshot (366)" src="https://github.com/user-attachments/assets/234c3eaa-81c5-4cb4-ae6d-6ab3793d2d07" />
 # Paladin
 
